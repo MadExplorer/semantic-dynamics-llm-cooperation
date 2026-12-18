@@ -1,0 +1,19 @@
+[project]
+name = "population-level-monitoring-of-llm-agents"
+version = "0.1.0"
+description = "Output-only monitoring of cooperation in LLM agent populations"
+requires-python = ">=3.10"
+dependencies = [
+    "huggingface-hub",
+    "matplotlib",
+    "numpy",
+    "openai>=1.40",
+    "scikit-learn",
+    "scipy",
+    "tokenizers",
+    "sympy",
+    "mpmath",
+]
+
+[tool.uv]
+package = false
