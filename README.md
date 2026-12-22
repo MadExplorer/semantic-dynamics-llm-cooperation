@@ -1,8 +1,6 @@
 # Population-Level Monitoring of LLM Agents: Semantic Dynamics as an Early Warning of Hidden Cooperation
 
-**Paper (arXiv / PDF)** · [Link to paper — coming soon]
-
-**External dataset (~1 GB of generated transcripts)** · [Link to dataset — coming soon]
+**Paper (arXiv / PDF)** · https://arxiv.org/abs/2612.32309
 
 Can an operator spot cooperation without seeing what agents receive or how they communicate? We track how similar their generated reasoning and replies are over time. A change in the population can flag a period for review, even when no individual response looks unusual. The signal alone cannot establish intent or identify a hidden channel.
 
